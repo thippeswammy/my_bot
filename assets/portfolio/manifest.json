@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "owner": "thippeswammy",
+  "repo": "my_bot",
+  "updatedAt": "2026-12-12T14:49:11Z",
+  "items": [
+    {
+      "type": "video",
+      "src": "my_bot_gazebo_simulation.mp4",
+      "poster": "my_bot_gazebo_simulation.poster.webp",
+      "title": "ROS 2 Humble & Gazebo Differential-Drive Robot Simulation",
+      "width": 1280,
+      "height": 720,
+      "duration": 64.6,
+      "hasAudio": false
+    },
+    {
+      "type": "image",
+      "src": "my_bot_lidar_camera_view.webp",
+      "title": "Gazebo Simulation: Camera Frustum & 2D LiDAR Sensor Rays",
+      "width": 1400,
+      "height": 788,
+      "fit": "contain"
+    },
+    {
+      "type": "image",
+      "src": "my_bot_urdf_closeup.webp",
+      "title": "Differential-Drive Robot URDF Model with LiDAR & Camera",
+      "width": 1400,
+      "height": 788,
+      "fit": "contain"
+    },
+    {
+      "type": "image",
+      "src": "my_bot_obstacle_world.webp",
+      "title": "Gazebo Obstacle Cone Course Environment",
+      "width": 1400,
+      "height": 788,
+      "fit": "contain"
+    }
+  ]
+}
